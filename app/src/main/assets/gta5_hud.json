@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "gameId": "gta5",
+  "defaultMode": "on_foot",
+  "globalOpacity": 0.85,
+  "modes": [
+    {
+      "id": "on_foot",
+      "label": "A Pé",
+      "accent": "#3FB950",
+      "elements": [
+        { "id": "look", "type": "look_area", "label": "CÂMERA", "x": 0.74, "y": 0.50, "size": 340, "height": 300, "opacity": 0.35,
+          "binding": { "kind": "mouse_look", "sensitivity": 1.6 } },
+        { "id": "move", "type": "stick", "x": 0.13, "y": 0.68, "size": 150,
+          "binding": { "kind": "keys4", "keys": ["W", "S", "A", "D"], "deadzone": 0.3 } },
+        { "id": "fire", "type": "button", "label": "FOGO", "x": 0.92, "y": 0.50, "size": 88, "color": "#FF4D4D",
+          "binding": { "kind": "mouse", "code": "LEFT" } },
+        { "id": "aim", "type": "button", "label": "MIRA", "x": 0.80, "y": 0.60, "size": 64,
+          "binding": { "kind": "mouse", "code": "RIGHT" } },
+        { "id": "jump", "type": "button", "label": "PULAR", "x": 0.93, "y": 0.73, "size": 64,
+          "binding": { "kind": "key", "code": "SPACE" } },
+        { "id": "reload", "type": "button", "label": "R", "x": 0.82, "y": 0.84, "size": 54,
+          "binding": { "kind": "key", "code": "R" } },
+        { "id": "sprint", "type": "button", "label": "CORRER", "x": 0.28, "y": 0.84, "size": 58, "toggle": true,
+          "binding": { "kind": "key", "code": "SHIFT" } },
+        { "id": "enter", "type": "button", "label": "ENTRAR", "x": 0.68, "y": 0.80, "size": 60, "color": "#00E5FF",
+          "binding": { "kind": "key", "code": "F" }, "switchModeOnPress": "vehicle" },
+        { "id": "wheel", "type": "trigger", "label": "ARMAS", "x": 0.07, "y": 0.10, "size": 84,
+          "binding": { "kind": "key", "code": "TAB" } },
+        { "id": "cover", "type": "trigger", "label": "COBERTURA", "x": 0.19, "y": 0.10, "size": 84,
+          "binding": { "kind": "key", "code": "Q" } },
+        { "id": "cam", "type": "trigger", "label": "VISTA", "x": 0.81, "y": 0.10, "size": 84,
+          "binding": { "kind": "key", "code": "V" } },
+        { "id": "phone", "type": "trigger", "label": "CELULAR", "x": 0.93, "y": 0.10, "size": 84,
+          "binding": { "kind": "key", "code": "UP" } },
+        { "id": "menu", "type": "button", "label": "ESC", "x": 0.30, "y": 0.09, "size": 44, "opacity": 0.8,
+          "binding": { "kind": "key", "code": "ESC" } }
+      ]
+    },
+    {
+      "id": "vehicle",
+      "label": "Veículo",
+      "accent": "#00E5FF",
+      "elements": [
+        { "id": "look", "type": "look_area", "label": "CÂMERA", "x": 0.80, "y": 0.28, "size": 300, "height": 140, "opacity": 0.3,
+          "binding": { "kind": "mouse_look", "sensitivity": 1.4 } },
+        { "id": "steer", "type": "stick", "x": 0.14, "y": 0.72, "size": 160,
+          "binding": { "kind": "keys4", "keys": ["", "", "A", "D"], "deadzone": 0.22, "lock": "horizontal" } },
+        { "id": "gas", "type": "button", "label": "ACEL.", "x": 0.91, "y": 0.68, "size": 104, "color": "#3FB950",
+          "binding": { "kind": "key", "code": "W" } },
+        { "id": "brake", "type": "button", "label": "FREIO", "x": 0.76, "y": 0.78, "size": 84, "color": "#FF4D4D",
+          "binding": { "kind": "key", "code": "S" } },
+        { "id": "handbrake", "type": "button", "label": "MÃO", "x": 0.62, "y": 0.86, "size": 62,
+          "binding": { "kind": "key", "code": "SPACE" } },
+        { "id": "horn", "type": "button", "label": "BUZ.", "x": 0.30, "y": 0.86, "size": 52,
+          "binding": { "kind": "key", "code": "E" } },
+        { "id": "exit", "type": "button", "label": "SAIR", "x": 0.62, "y": 0.64, "size": 60, "color": "#FFB020",
+          "binding": { "kind": "key", "code": "F" }, "switchModeOnPress": "on_foot" },
+        { "id": "radio", "type": "trigger", "label": "RÁDIO", "x": 0.07, "y": 0.10, "size": 84,
+          "binding": { "kind": "key", "code": "Q" } },
+        { "id": "lookback", "type": "trigger", "label": "RÉ-OLHAR", "x": 0.19, "y": 0.10, "size": 84,
+          "binding": { "kind": "key", "code": "C" } },
+        { "id": "cam", "type": "trigger", "label": "VISTA", "x": 0.93, "y": 0.10, "size": 84,
+          "binding": { "kind": "key", "code": "V" } },
+        { "id": "menu", "type": "button", "label": "ESC", "x": 0.30, "y": 0.09, "size": 44, "opacity": 0.8,
+          "binding": { "kind": "key", "code": "ESC" } }
+      ]
+    }
+  ]
+}
